@@ -4,4 +4,4 @@ Welcome to the MoveIt wiki!
 
 [Here's](https://github.com/BjoernKorioth/MoveIt/wiki/Git-Introduction) a general introduction to Git.
 
-[Here's]() how to use Git in our project.
+[Here's](https://github.com/BjoernKorioth/MoveIt/wiki/How-to-Git) how to use Git in our project.
