@@ -1,11 +1,11 @@
 # Git Intro
 
 ## Installation
-Go and get Git [here](scm.git.org/downloads).
+Go and get Git [here](https://git-scm.com/downloads).
 
 This is the CLI version (usable from the console only). There are only plenty of GUI versions that make it easier to use Git.
 
-I can recommend the GitHub GUI client. Get it from [here]().
+I can recommend the GitHub GUI client. Get it from [here](https://desktop.github.com).
 
 ## What is Git?
 Git is version control system. That is, it manages different version of files that can result from you changing the files or even different working remotely on the files, where every one has her/his own version.
