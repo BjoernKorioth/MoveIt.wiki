@@ -1,6 +1,6 @@
 Welcome to the MoveIt wiki!
 
-[Here's]() the Read Me - including the setup/installation guide.
+[Here's](https://github.com/BjoernKorioth/MoveIt/blob/master/README.md) the Read Me - including the setup/installation guide.
 
 [Here's](https://github.com/BjoernKorioth/MoveIt/wiki/Git-Introduction) a general introduction to Git.
 
