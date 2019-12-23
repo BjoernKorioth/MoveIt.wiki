@@ -3,7 +3,7 @@ We have labels for each area in our app. Please assign labels to your cards acco
 
 * _Information_: Everything related to the information articles.
 * _Progress_: Everything related to activities and goals. This is mostly the "Progress" page, but also the "Add Activity" page, because it uses the same database entities (activities)
-* _Rewards_: Everything related to goals and challenges
+* _Rewards_: Everything related to trophies and challenges
 * _Socialfeed_: Everything related to posts, likes and comments
 * _Leaderboard_: Everything related to the leaderboard
 * _Admin Dashboard_: Everything related to the admin dashboard, such as the "Export Data" feature
