@@ -1,6 +1,7 @@
 ## Labels
 We have labels for each area in our app. Please assign labels to your cards according to the area it belongs to.
 
+* _Account Management_: Everything related to user accounts, such as sign in, registration, logout.
 * _Information_: Everything related to the information articles.
 * _Progress_: Everything related to activities and goals. This is mostly the "Progress" page, but also the "Add Activity" page, because it uses the same database entities (activities)
 * _Rewards_: Everything related to trophies and challenges
