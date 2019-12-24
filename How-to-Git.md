@@ -20,7 +20,7 @@ When you know want to work on a specific backlog item, enter the branch that cor
 
 If no branch exists yet, you can create one:
 
-```$ git branch yourBranchName```
+```$ git checkout -b yourBranchName```
 
 ### 2. Update your project
 Before you start making changes, quickly update your project to the latest state of the remote repository:
