@@ -14,7 +14,7 @@ Firstly, check if there are any new branches on the remote:
 
 ```$ git fetch```
 
-When you know want to work on a specific backlog item, enter the branch that corresponds to that item:
+When you know want to work on a specific backlog item, enter the branch that corresponds to that item's label:
 
 ```$ git checkout yourBranchName```
 
