@@ -4,6 +4,8 @@
 
 + Ionic 4 & Firebase book (online) : https://proquest.techbus.safaribooksonline.de/9781484237755
 
-Angular https://www.youtube.com/watch?v=5wtnKulcquA 
+* Angular https://www.youtube.com/watch?v=5wtnKulcquA 
 
-Ionic https://www.youtube.com/watch?v=qTdwUpQRptc
+* Ionic https://www.youtube.com/watch?v=qTdwUpQRptc
+
+* Git https://www.atlassian.com/git
