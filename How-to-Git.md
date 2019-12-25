@@ -43,4 +43,4 @@ If you've create new files, you have to tell Git to track them by running:
 ## Publishing changes
 If you're done working on something, publish your changes back to the remote, so everybody can see it. To do so, run the following command:
 
-```$ git push```
+```$ git push origin yourBranchName```
