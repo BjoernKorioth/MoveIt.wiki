@@ -1,4 +1,5 @@
 # Git Intro
+A more in depth tutorial can be found [here](https://www.atlassian.com/git).
 
 ## Installation
 Go and get Git [here](https://git-scm.com/downloads).
