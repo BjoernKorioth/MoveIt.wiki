@@ -12,3 +12,5 @@ Run ```$ ionic build```.
 And then upload the project to firebase hosting:
 ```$ firebase deploy```
 
+See (here)[https://ionicframework.com/docs/angular/pwa] for more info.
+
