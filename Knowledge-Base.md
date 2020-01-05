@@ -3,6 +3,8 @@ Please post here all relevant articles, stackoverflow questions and other materi
 ## AngularFire
 The documentation is here: https://github.com/angular/angularfire
 
+For us, the database section is especially relevant: https://github.com/angular/angularfire/tree/master/docs/rtdb
+
 ### Route Guards
 To make sure only logged in users can see certain pages, AngularFire provides route guards: https://github.com/angular/angularfire/blob/master/docs/auth/router-guards.md
 
