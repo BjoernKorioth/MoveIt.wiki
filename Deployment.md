@@ -1,5 +1,5 @@
 ## ```ionic build``` issue
-There is an issue with ```ionic build```. See [here](https://github.com/ionic-team/ionic-cli/issues/4262).
+There is an issue with ```ionic build```, which makes the building take forever. See [here](https://github.com/ionic-team/ionic-cli/issues/4262).
 
 The fix is to go back to a previous angular-devkit version in the package.json ```"@angular-devkit/build-angular": "~0.801.2",```.
 
