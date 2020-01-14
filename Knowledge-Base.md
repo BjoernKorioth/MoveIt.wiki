@@ -15,7 +15,7 @@ There is an issue with those guards. I used the fix described here: https://gith
 ### Dealing with Observables
 How to get a value from an observable: https://stackoverflow.com/questions/37607257/rxjs-get-value-from-observable
 
-## Getting arrays with their indices/keys
+### Getting arrays with their indices/keys
 In the case of posts or goals, the ID is the key and not the property of an object. If we're using angularfire now to get a list of goals, we don't have their IDs.
 
 To have access to the IDs, I've used something like the following:
