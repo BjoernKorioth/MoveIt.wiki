@@ -6,7 +6,16 @@ The fix is to go back to a previous angular-devkit version in the package.json `
 ## 1. Merging all branches
 Merge all branches into master before the deployment. Resolve merge conflicts.
 
-## 2. Build and upload the project
+You can try to merge multiple branches at once. Git uses the "octopus" merge strategy then. Unfortunately, octopus cannot handle merge conflicts, so if a file was edited by more than one branch, the octopus merge will fail (since a merge conflict occurs and octopus cannot handle merge conflicts). You can try to figure out which branches will merge without a conflict and merge them all together at once. And then one by one, merge the branches with conflicts, so that you can resolve the conflicts.
+
+## 2. Update all branches
+Now that all changes have been merged into master, we have to fast-forward the branches to the state of the master branch. In the root folder of the project, the ```updateBranches.sh``` script will take care of this. Copy it to the parent of the project folder (e.g. copy ```/users/Konstantin/``` if the project is in ```/users/Konstantin/MoveIt```). ```cd``` to the project folder and run it from the parent folder:
+
+```../updateBranches.sh```
+
+This will update all branches to the state of the master branch.
+
+## 3. Build and upload the project
 Run ```$ ionic build```.
 
 And then upload the project to firebase hosting:
