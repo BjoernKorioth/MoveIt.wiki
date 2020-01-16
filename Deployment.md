@@ -11,7 +11,7 @@ You can try to merge multiple branches at once. Git uses the "octopus" merge str
 ## 2. Update all branches
 Now that all changes have been merged into master, we have to fast-forward the branches to the state of the master branch. In the root folder of the project, the ```updateBranches.sh``` script will take care of this. Copy it to the parent of the project folder (e.g. copy ```/users/Konstantin/``` if the project is in ```/users/Konstantin/MoveIt```). ```cd``` to the project folder and run it from the parent folder:
 
-```../updateBranches.sh```
+```$ ../updateBranches.sh```
 
 This will update all branches to the state of the master branch.
 
