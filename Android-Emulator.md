@@ -7,6 +7,9 @@ https://www.youtube.com/watch?v=ZWrKakQOCYE&t=319s
 
 ## 2 Create a Virtual Device with some SDK's
 
+I (Murat) use google nexus 5 with Android 9 
+
+
 same video as before:
 https://www.youtube.com/watch?v=ZWrKakQOCYE&t=319s
 
