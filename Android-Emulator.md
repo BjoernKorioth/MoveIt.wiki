@@ -12,6 +12,8 @@ https://www.youtube.com/watch?v=ZWrKakQOCYE&t=319s
 
 ## 3 Download gradle to your device
 
+download here: https://gradle.org/install/
 
+then set environment variable (Windows): https://www.360logica.com/blog/how-to-configure-gradle-on-windows-machine/
 
 ## 4 Set all important environment variables in order to enable cordova emulate android
