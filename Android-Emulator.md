@@ -2,8 +2,16 @@
 
 Install Android studio and create a sample project
 
+See video: 
+https://www.youtube.com/watch?v=ZWrKakQOCYE&t=319s
+
 ## 2 Create a Virtual Device with some SDK's
 
+same video as before:
+https://www.youtube.com/watch?v=ZWrKakQOCYE&t=319s
+
 ## 3 Download gradle to your device
+
+
 
 ## 4 Set all important environment variables in order to enable cordova emulate android
