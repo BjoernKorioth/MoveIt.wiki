@@ -21,8 +21,7 @@ See [here](https://ionicframework.com/docs/angular/pwa) for more info.
 PS: If you're not logged in yet as a firebase user, do so by running ```$ firebase login```
 
 ## Helpful Ressources
-### Cordova Manual
-https://cordova.apache.org/docs/en/latest/guide/platforms/android/
+* Cordova Manual: https://cordova.apache.org/docs/en/latest/guide/platforms/android/
 
 ### Possible Errors
 #### "GetProjectMetadata" does not exist
