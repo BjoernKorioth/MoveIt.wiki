@@ -20,6 +20,21 @@ See [here](https://ionicframework.com/docs/angular/pwa) for more info.
 
 PS: If you're not logged in yet as a firebase user, do so by running ```$ firebase login```
 
+## Deploying to Android
+### Setting up the Device
+1. Tap 7 times on the build number in your phone's settings to unlock the developer mode
+2. Enable USB Debugging in the Developer mode sections in the settings
+3. Connect the device with your computer
+
+### Getting Android resources of the app
+1. In case there us now android folder in the platforms folder run: ```ionic cordova platform add android```
+
+### Run the app
+1. Make sure your device is connected OR you have started an emulator started
+2. enter the following command in the console: ```ionic cordova run android --prod```
+
+
+
 ## Helpful Ressources
 * Cordova Manual: https://cordova.apache.org/docs/en/latest/guide/platforms/android/
 
