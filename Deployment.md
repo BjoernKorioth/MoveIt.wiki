@@ -24,11 +24,11 @@ PS: If you're not logged in yet as a firebase user, do so by running ```$ fireba
 ### Cordova Manual
 https://cordova.apache.org/docs/en/latest/guide/platforms/android/
 
-## Possible Errors
-### "GetProjectMetadata" does not exist
+### Possible Errors
+#### "GetProjectMetadata" does not exist
 https://stackoverflow.com/questions/60174503/job-name-getprojectmetadata-does-not-exist
 
-### ```ionic build``` issue
+#### ```ionic build``` issue
 There is an issue with ```ionic build```, which makes the building take forever. See [here](https://github.com/ionic-team/ionic-cli/issues/4262).
 
 The fix is to go back to a previous angular-devkit version in the package.json ```"@angular-devkit/build-angular": "~0.801.2",```.
