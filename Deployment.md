@@ -27,7 +27,7 @@ PS: If you're not logged in yet as a firebase user, do so by running ```$ fireba
 3. Connect the device with your computer
 
 ### Getting Android resources of the app
-1. In case there us now android folder in the platforms folder run: ```ionic cordova platform add android```
+1. In case there is no  ```platforms/android``` folder run: ```ionic cordova platform add android```
 
 ### Run the app
 1. Make sure your device is connected OR you have started an emulator started
