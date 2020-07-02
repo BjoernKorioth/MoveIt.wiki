@@ -21,7 +21,7 @@ See [here](https://ionicframework.com/docs/angular/pwa) for more info.
 PS: If you're not logged in yet as a firebase user, do so by running ```$ firebase login```
 
 ## Possible Errors
-###"GetProjectMetadata" does not exist
+### "GetProjectMetadata" does not exist
 https://stackoverflow.com/questions/60174503/job-name-getprojectmetadata-does-not-exist
 
 ### ```ionic build``` issue
